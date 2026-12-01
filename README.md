@@ -51,6 +51,3 @@ I gained hands-on experience applying computer vision and deep learning techniqu
 
 
 
----
-
-*This repository is part of my Artificial Intelligence learning portfolio, documenting my progress and practical experience in Computer Vision.*
