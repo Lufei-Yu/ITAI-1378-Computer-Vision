@@ -18,7 +18,7 @@ The projects demonstrate my hands-on experience with image processing, deep lear
 - Explore object detection techniques.
 - Understand Visual Language Models and multimodal AI.
 - Evaluate model performance and interpret experimental results.
-- 
+  
 
 ## Technologies & Tools
 
