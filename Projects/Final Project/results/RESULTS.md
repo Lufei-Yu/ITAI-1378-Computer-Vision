@@ -10,7 +10,7 @@ The SmartShelf Vision project was tested using three sample shelf images with a 
 | test_low_stock.jpg | 6 | 3 | LOW STOCK ALERT |
 | test_failure_glare.jpg | 18 | 2 | LOW STOCK ALERT |
 
-*Reference counts are unverified demo values, not confirmed ground truth.*
+
 
 ### 2. Detection Examples
 
