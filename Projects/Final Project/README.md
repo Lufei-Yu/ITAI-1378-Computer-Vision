@@ -42,9 +42,7 @@ The SmartShelf workflow follows these stages:
 5. **Alert and Visualization:** Displays inventory status and annotated images.
 6. **Evaluation and Outputs:** Exports detection results and count-comparison metrics.
 
-### Architecture Diagram
 
-![SmartShelf System Architecture](./SmartShelf_Architecture.png)
 
 ## 5. Technical Approach
 
