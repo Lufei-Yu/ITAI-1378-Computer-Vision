@@ -103,7 +103,7 @@ The evaluation uses supplied ground-truth counts to calculate count errors. Thes
 ### Option 1: Google Colab
 
 1. Open Google Colab.
-2. Upload `SmartShelf_agent.ipynb`.
+2. Upload `SmartShelf_Vision_agent.ipynb`.
 3. Select a suitable runtime.
 4. Run the notebook cells in order.
 5. Allow the notebook to install the required packages.
