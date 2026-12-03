@@ -60,6 +60,4 @@ Through these two projects, I gained experience in:
 
 
 
----
 
-*These projects represent my practical learning experience and progress in artificial intelligence and computer vision.*
